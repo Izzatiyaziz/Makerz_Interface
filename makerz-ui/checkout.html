@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang = "en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Check Out</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="shortcut icon" href="https://cdn.store-assets.com/s/735049/f/7094478.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha384-k6RqeWeci5ZR/Lv4MR0sA0FfDOMhA9rE6D5gp3I6ndzKc5I5I+LpcN0e6ugHk9dz" crossorigin="anonymous">
+</head>
+<body>
+    <header>
+    <!--navbar Logo-->
+        <nav>
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html">
+                  <img src="images/logo.png" alt="Logo" style="width:100px;" class="rounded-pill">
+                </a>
+            </div>
+            <!--navbar Home, Product,...-->
+            <ul class="nav-list">
+                <li class="nav-item"><a href="index.html">Home</a></li>
+                <li class="nav-item dropdown">
+                    <a href="product.html" class="dropbtn" onclick="myFunction()">Product
+                        <i class="fa fa-caret-down"></i>
+                    </a>
+                    <div class="dropdown-content" id="myDropdown">
+                        <a href="shoe.html">Shoe</a>
+                        <a href="shirt.html">Clothing</a>
+                        <a href="aksesori.html">Accessories</a>
+                    </div>
+                </li>
+                <li class="nav-item"><a href="https://t.me/makerzcommunity">Makerz Community</a></li>
+                <li class="nav-item"><a href="size.html">Sizing Chart</a></li>
+            </ul>
+            <div class="icons">
+              <a href="/projek_updated/orderTracking.html">
+                  <i class="fa fa-truck"></i>
+              </a>
+              <a href="/projek_updated/checkout.html">
+                  <span class="cart-icon"><i class="fa-solid fa-cart-shopping"></i>
+              </a>  
+              <span class="cart-notification">2</span>
+              <a href="/projek_updated/login.html"><i class="fa-solid fa-user"></i></a>
+        </div>
+        </nav>
+    </header>
+    <body>
+      <!--Checkout-->
+      <main>
+          <div class="container">
+            <h2> Checkout </h2>
+            <p>Enjoy the product and don't forget to give feedback.</p>
+            <br>
+            <div class="row">
+              <div class="col-75">
+                <form id="orderForm">
+                  <div class="row">
+                    <div class="col-50">
+                      <h3>Billing Address</h3>
+                      <label for="fname"><i class="fa fa-user"></i> Full Name</label>
+                      <input type="text" id="fname" name="firstname" placeholder="John M. Doe" required>
+                      <label for="email"><i class="fa fa-envelope"></i> Email</label>
+                      <input type="text" id="email" name="email" placeholder="john@example.com" required>
+                      <label for="adr"><i class="fa fa-address-card-o"></i> Address</label>
+                      <input type="text" id="adr" name="address" placeholder="542 W. 15th Street" required>
+                      <label for="city"><i class="fa fa-institution"></i> City</label>
+                      <input type="text" id="city" name="city" placeholder="New York" required>
+                      <div class="row">
+                        <div class="col-50">
+                          <label for="state">State</label>
+                          <input type="text" id="state" name="state" placeholder="NY" required>
+                        </div>
+                        <div class="col-50">
+                          <label for="zip">Zip</label>
+                          <input type="text" id="zip" name="zip" placeholder="10001" required>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!--Payment Gateway-->          
+                    <div class="col-50">
+                      <h3>Payment</h3>
+                      <label for="cname">Name on Card</label>
+                      <input type="text" id="cname" name="cardname" placeholder="John More Doe" required>
+                      <label for="ccnum">Credit card number</label>
+                      <input type="text" id="ccnum" name="cardnumber" placeholder="1111-2222-3333-4444" required>
+                      <label for="expmonth">Exp Month</label>
+                      <input type="text" id="expmonth" name="expmonth" placeholder="September" required>
+                      <div class="row">
+                        <div class="col-50">
+                          <label for="expyear">Exp Year</label>
+                          <input type="text" id="expyear" name="expyear" placeholder="2018" required>
+                        </div>
+                        <div class="col-50">
+                          <label for="cvv">CVV</label>
+                          <input type="text" id="cvv" name="cvv" placeholder="352" required>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!--Button Place Order-->
+                  <label>
+                    <input type="checkbox" checked="checked" name="sameadr"> Shipping address same as billing
+                  </label>
+                  <input type="submit" value="Place to order" class="btn" onclick="handleSubmit(event)">
+                </form>
+              </div>
+              <script>
+                function handleSubmit(event) {
+                    event.preventDefault(); 
+                    window.location.href = 'orderTracking.html';
+                }
+            </script>
+            
+            <!--Cart-->          
+              <div class="col-25">
+                <div class="container">
+                  <h4>Cart <span class="price" style="color:black"><i class="fa fa-shopping-cart"></i> <b>2</b></span></h4>
+                  <div class="product-image">
+                    <img src="images\kapukB.jpg" alt="OL ASAS KAPUK">
+                  </div>
+                <div class="product-info">
+                    <h2>OL ASAS KAPUK</h2>
+                    <p>RM 179.00</p>
+                </div>
+                <div class="product-image">
+                  <img src="images\totebag.jpg" alt="MAKERZ TOTE BAG">
+              </div>
+              <div class="product-info">
+                  <h2>MAKERZ TOTE BAG</h2>
+                  <p>RM 39.00</p>
+              </div>
+                  <hr>
+                  <p>Total <span class="price" style="color:black"><b>RM218.00</b></span></p>
+                </div>
+              </div>
+              <!-- Container for displaying bill -->
+              <div id="bill-container">
+                <!-- This is where the bill will be displayed -->
+              </div>
+            </div>
+          </div>
+          <br>
+      <section class="promo-banners">
+          <div class="banner"></div>
+      </section>
+
+      <!-- Footer -->
+      <footer>
+      <div class="footer_main">
+        <div class="tag">
+            <h1>Follow us</h1>
+            <div class="social_link">
+              <a href="https://www.facebook.com/profile.php?id=100087938181700"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="https://www.tiktok.com/@kasutmakerz?_t=8iKTTpFdABe&_r=1"><i class="fa-brands fa-tiktok"></i></a>
+              <a href="https://instagram.com/kasutmakerz"><i class="fa-brands fa-instagram"></i></a>
+              <a href="https://01128034898.wasap.my/"><i class="fa-brands fa-whatsapp"></i></a>
+              <a href="https://www.youtube.com/@KASUTMAKERZMOVE/videos"><i class="fa-brands fa-youtube"></i></a> 
+            </div>
+        </div>
+
+          <div class="tag">
+            <h1>We accept</h1>
+            <img src="/images/payPal.png" alt="payPal" style="width: 25px;"> 
+            <img src="https://s3.dualstack.ap-southeast-1.amazonaws.com/eesb.public/images/payment/payments_payex.svg" alt="payment_payex" loading="lazy" width="85px">
+          </div>
+            
+          <div class="tag">
+            <h1>Quick links</h1>
+            <a href="https://maps.app.goo.gl/z7JQQFgKz2XTqFGc7" title="Go to maps section">Location</a>
+            <a href="contact.html" title="Go to contact us section">Contact us</a>
+          </div>
+
+          <div class="tag">
+            <h1>Our mission</h1>
+            <p>Quality materials, good designs, craftsmanship and sustainability. Our Local Brand MAKERZ EMPIRE (003261761-W)</p>
+          </div>
+
+          <div class="bottom-links"></div>
+            <p>© {{2021}} Makerz Empire</p>
+            <p>Terms of Service | Privacy Policy | Refund Policy</p>
+          </div>
+      </div>
+      </footer>
+    </main>
+  <script>
+    document
+		.getElementById("orderForm")
+		.addEventListener("submit", function (event) {
+			event.preventDefault();
+
+			const form = document.getElementById("orderForm");
+			const inputs = form.querySelectorAll("input[required]");
+			let allFilled = true;
+
+			inputs.forEach(function (input) {
+				if (!input.value) {
+					allFilled = false;
+				}
+			});
+
+			if (allFilled) {
+				alert("Success! Your order has been placed.");
+			} else {
+				alert("Please fill all the required fields.");
+			}
+		});
+  </script>
+  </body>
+</html>

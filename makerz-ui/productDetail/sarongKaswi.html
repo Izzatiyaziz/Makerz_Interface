@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang = "en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Edition</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="shortcut icon" href="https://cdn.store-assets.com/s/735049/f/7094478.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha384-k6RqeWeci5ZR/Lv4MR0sA0FfDOMhA9rE6D5gp3I6ndzKc5I5I+LpcN0e6ugHk9dz" crossorigin="anonymous">
+</head>
+<body>
+    <header>
+    <!--navbar Logo-->
+        <nav>
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html">
+                  <img src="../images/logo.png" alt="Logo" style="width:100px;" class="rounded-pill">
+                </a>
+              </div>
+
+    <!--navbar Home, Product,...-->
+            <ul class="nav-list">
+                <li class="nav-item"><a href="../index.html">Home</a></li>
+                <li class="nav-item dropdown">
+                    <a href="../product.html" class="dropbtn" onclick="myFunction()">Product
+                        <i class="fa fa-caret-down"></i>
+                    </a>
+                    <div class="dropdown-content" id="myDropdown">
+                      <a href="../shoe.html">Shoe</a>
+                      <a href="../shirt.html">Clothing</a>
+                      <a href="../aksesori.html">Accessories</a>
+                    </div>
+                </li>
+                <li class="nav-item"><a href="https://t.me/makerzcommunity">Makerz Community</a></li>
+                <li class="nav-item"><a href="../size.html">Sizing Chart</a></li>
+            </ul>
+            <div class="icons">
+              <a href="/projek_updated/orderTracking.html">
+                  <i class="fa fa-truck"></i>
+              </a>
+              <a href="/projek_updated/checkout.html">
+              <span class="cart-icon"><i class="fa-solid fa-cart-shopping"></i></a>
+              <span class="cart-notification">2</span>
+              <a href="/projek_updated/login.html"><i class="fa-solid fa-user"></i></a>
+          </div>
+        </nav>
+    </header>
+<body>
+    
+    <div class="container">
+        <div class="product-details">
+            <div class="product-images">
+                <img src="../images/kaswisarongBasic.jpg" alt="Sarong Kaswi" height="400" width="400">
+            </div>
+            <div class="product-info">
+                <h1>SARONG KASWI </h1>
+                <h2>RM159.00</h2>
+                <p class="description">
+                   This is a high-quality shoe designed for comfort and style. Makerz Streetwear Sneakers are the latest trend in footwear, combining premium vegan leather with breathable mesh. Available in Midnight Black, Electric Blue, and Sunset Orange, they feature a sleek design and reflective accents. With memory foam insoles and a sturdy rubber outsole, they offer comfort and durability.
+                </p>
+                <div class="sizes">
+                    <label for="size">Size:</label>
+                    <select id="size" name="size">
+                        <option value="36eu">36eu/4uk/23cm</option>
+                        <option value="37eu">37eu/4.5uk/23.5cm</option>
+                        <option value="38eu">38eu/5uk/24cm</option>
+                        <option value="39eu">39eu/6uk/24.5cm</option>
+                        <option value="40eu">40eu/6.5uk/25cm</option>
+                        <option value="41eu">41eu/7.5uk/25.5cm</option>
+                        <option value="42eu">42eu/8uk/26cm</option>
+                        <option value="43eu">43eu/8.5uk/27.5cm</option>
+                        <option value="44eu">44eu/9uk/28cm</option>
+                        <option value="45eu">45eu/10uk/29cm</option>
+                        <option value="46eu">46eu/11uk/30cm</option>
+                        <option value="47eu">47eu/12.5uk/30.5cm</option>
+                    </select>
+                </div>
+                <br>
+                <button value="add-to-cart" onclick="addToCartAndRedirect()">Add to Cart</button>
+
+                <script>
+                function addToCartAndRedirect() {
+                    // Add item to cart logic here
+                    // Redirect to the next page
+                    window.location.href = '/projek_updated/checkout.html';
+                }
+                </script>
+            </div>
+        </div>
+    </div>
+  <!-- Footer -->
+  <footer>
+    <div class="footer_main">
+      <div class="tag">
+          <h1>Follow us</h1>
+          <div class="social_link">
+            <a href="https://www.facebook.com/profile.php?id=100087938181700"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://www.tiktok.com/@kasutmakerz?_t=8iKTTpFdABe&_r=1"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="https://instagram.com/kasutmakerz"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://01128034898.wasap.my/"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://www.youtube.com/@KASUTMAKERZMOVE/videos"><i class="fa-brands fa-youtube"></i></a> 
+          </div>
+      </div>
+
+        <div class="tag">
+          <h1>We accept</h1>
+          <img src="/images/payPal.png" alt="payPal" style="width: 25px;"> 
+          <img src="https://s3.dualstack.ap-southeast-1.amazonaws.com/eesb.public/images/payment/payments_payex.svg" alt="payment_payex" loading="lazy" width="85px">
+        </div>
+          
+        <div class="tag">
+          <h1>Quick links</h1>
+          <a href="https://maps.app.goo.gl/z7JQQFgKz2XTqFGc7" title="Go to maps section">Location</a>
+          <a href="https://www.w3schools.com/html/" title="Go to contact us section">Contact us</a>
+        </div>
+
+        <div class="tag">
+          <h1>Our mission</h1>
+          <p>Quality materials, good designs, craftsmanship and sustainability. Our Local Brand MAKERZ EMPIRE (003261761-W)</p>
+        </div>
+
+        <div class="bottom-links"></div>
+          <p>© {{2021}} Makerz Empire</p>
+          <p>Terms of Service | Privacy Policy | Refund Policy</p>
+        </div>
+    </div>
+    </footer>
+  
+</body>
+</html>
+
+   
+

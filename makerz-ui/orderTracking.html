@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Makerz Order Tracking</title>
+		<link rel="stylesheet" href="styles.css" />
+		<link rel="shortcut icon" href="https://cdn.store-assets.com/s/735049/f/7094478.png">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha384-k6RqeWeci5ZR/Lv4MR0sA0FfDOMhA9rE6D5gp3I6ndzKc5I5I+LpcN0e6ugHk9dz" crossorigin="anonymous">
+	</head>
+	
+	<style>
+		body {
+			font-family: Arial, sans-serif;
+			background-image: linear-gradient(rgb(233, 201, 42), black);
+			margin: 0;
+			padding: 0;
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			height: 100vh;
+		}
+
+		.container {
+			background-color: white;
+			padding: 20px;
+			border-radius: 8px;
+			box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+			width: 300px;
+		}
+
+		h1 {
+			font-size: 24px;
+			margin-bottom: 20px;
+			text-align: center;
+		}
+
+		form {
+			display: flex;
+			flex-direction: column;
+		}
+
+		label {
+			margin-bottom: 5px;
+			font-weight: bold;
+		}
+
+		input {
+			margin-bottom: 15px;
+			padding: 10px;
+			border: 1px solid #ddd;
+			border-radius: 4px;
+		}
+
+		button {
+			padding: 10px;
+			border: none;
+			border-radius: 4px;
+			background-color: #007bff;
+			color: white;
+			cursor: pointer;
+		}
+
+		button:hover {
+			background-color: #0056b3;
+		}
+
+		#orderDetails {
+			margin-top: 20px;
+		}
+
+		.hidden {
+			display: none;
+		}
+	</style>
+	<body>
+
+		<div class="container">
+			<h1>Makerz Order Tracking</h1>
+			<form id="trackingForm">
+				<label for="email">Email:</label>
+				<input type="email" id="email" name="email" required />
+
+				<label for="orderNumber">Order Number:</label>
+				<input type="text" id="orderNumber" name="orderNumber" required />
+
+				<button type="submit">Track Order</button>
+			</form>
+			<div id="orderDetails" class="hidden">
+				<h2>Order Details</h2>
+				<p><strong>Order Number:</strong> <span id="displayOrderNumber"></span></p>
+				<p><strong>Tracking Number:</strong> <span id="trackingNumber"></span></p>
+				<p><strong>Shipping Status:</strong> <span id="shippingStatus"></span></p>
+			</div>
+		</div>
+		<script>
+			document
+				.getElementById("trackingForm")
+				.addEventListener("submit", function (event) {
+					event.preventDefault();
+
+					// Fetch the input values
+					var email = document.getElementById("email").value;
+					var orderNumber = document.getElementById("orderNumber").value;
+
+					// Simulate fetching order details
+					var orderDetails = {
+						orderNumber: orderNumber,
+						trackingNumber: "1Z99999999999999",
+						shippingStatus: "In Preparing",
+						receiptUrl: "receipt.pdf",
+					};
+
+					// Display order details
+					document.getElementById("displayOrderNumber").textContent =
+						orderDetails.orderNumber;
+					document.getElementById("trackingNumber").textContent =
+						orderDetails.trackingNumber;
+					document.getElementById("shippingStatus").textContent =
+						orderDetails.shippingStatus;
+					document.getElementById("orderDetails").classList.remove("hidden");
+				});
+		</script>
+	</body>
+</html>
